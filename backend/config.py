@@ -90,8 +90,8 @@ SECRET_PATHS = tuple(
 
 DEFAULT_CONFIG: Dict[str, Any] = {
     "app": {
-        "name": "Sip Agent",
-        "tagline": "饮品广告创作助手",
+        "name": "AIGC创作助手",
+        "tagline": "从产品卖点到商品海报与广告短片",
     },
     "server": {
         "host": "127.0.0.1",

@@ -1,4 +1,4 @@
-# Sip Agent backend dependencies (mirror of pyproject.toml for pip installs)
+# AIGC创作助手 backend dependencies (mirror of pyproject.toml for pip installs)
 # Python 3.10+
 
 # Web Framework

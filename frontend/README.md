@@ -1,6 +1,6 @@
-# Sip Agent — Frontend
+# AIGC创作助手 — Frontend
 
-Web UI for **Sip Agent**（饮品广告创作助手）: chat-driven short-film creation, one-click pipelines and a sandbox workbench. Built with Next.js 16, React 19 and Tailwind CSS 4. It talks to the Python backend in `../backend`.
+Web UI for **AIGC创作助手**: chat-driven short-film creation, one-click pipelines and a sandbox workbench. Built with Next.js 16, React 19 and Tailwind CSS 4. It talks to the Python backend in `../backend`.
 
 ## Commands
 
@@ -20,8 +20,8 @@ Copy `.env.example` to `.env.local` and adjust. All of these are read at **build
 | --- | --- | --- |
 | `BACKEND_API_URL` | `http://127.0.0.1:8000` | Target of the `/api/*` and `/code/*` rewrites in `next.config.ts` |
 | `NEXT_PUBLIC_API_URL` | `http://127.0.0.1:8000` | Base URL the browser uses for direct SSE streaming connections |
-| `NEXT_PUBLIC_APP_NAME` | `Sip Agent` | Product name (page title, sidebar, top bar) |
-| `NEXT_PUBLIC_APP_TAGLINE` | `饮品广告创作助手` | Tagline / meta description |
+| `NEXT_PUBLIC_APP_NAME` | `AIGC创作助手` | Product name (page title, sidebar, top bar) |
+| `NEXT_PUBLIC_APP_TAGLINE` | `从产品卖点到商品海报与广告短片` | Tagline / meta description |
 
 ## Branding
 

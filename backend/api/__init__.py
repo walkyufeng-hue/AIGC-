@@ -1,1 +1,1 @@
-"""FastAPI application package for the Sip Agent backend."""
+"""FastAPI application package for the AIGC创作助手 backend."""

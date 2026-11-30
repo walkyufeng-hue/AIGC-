@@ -1,4 +1,4 @@
-<h1 align="center">Sip Agent</h1>
+<h1 align="center">AIGC创作助手</h1>
 
 <p align="center">
   <b>Create beverage ads and product posters from a creative brief</b>
@@ -14,7 +14,7 @@
 
 ## What it is
 
-Sip Agent turns a one-line request into a multi-stage production pipeline (copy/script → character and scene design → storyboard → images → video → final cut). Every stage produces assets you can **view, confirm, edit and regenerate item by item**, so a human stays in the loop.
+AIGC创作助手 turns a one-line request into a multi-stage production pipeline (copy/script → character and scene design → storyboard → images → video → final cut). Every stage produces assets you can **view, confirm, edit and regenerate item by item**, so a human stays in the loop.
 
 Its core concept is the **scenario package**: one folder per industry scenario, declaring which stages it uses, default parameters, home-page copy and its own prompts. The same engine becomes a different product with a different scenario:
 

@@ -6,7 +6,7 @@ export interface BrandConfig {
 }
 
 export const brand: BrandConfig = {
-    name: process.env.NEXT_PUBLIC_APP_NAME || 'Sip Agent',
-    tagline: process.env.NEXT_PUBLIC_APP_TAGLINE || '饮品广告创作助手',
+    name: process.env.NEXT_PUBLIC_APP_NAME || 'AIGC创作助手',
+    tagline: process.env.NEXT_PUBLIC_APP_TAGLINE || '从产品卖点到商品海报与广告短片',
     storagePrefix: 'sfa',
 };

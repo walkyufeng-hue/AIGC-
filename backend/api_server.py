@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Entrypoint for the Sip Agent FastAPI server.
+Entrypoint for the AIGC创作助手 FastAPI server.
 """
 
 import os
