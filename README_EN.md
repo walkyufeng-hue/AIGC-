@@ -4,6 +4,8 @@
   <b>Create beverage ads and product posters from a creative brief</b>
 </p>
 
+<p align="center">Maintained by <a href="https://github.com/walkyufeng-hue">@walkyufeng-hue</a></p>
+
 <p align="center">
   <a href="./README.md">简体中文</a> | <b>English</b>
 </p>

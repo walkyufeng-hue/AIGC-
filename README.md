@@ -4,6 +4,8 @@
   <b>饮品广告创作助手 · 从产品卖点到商品海报与广告短片</b>
 </p>
 
+<p align="center">维护者 <a href="https://github.com/walkyufeng-hue">@walkyufeng-hue</a></p>
+
 <p align="center">
   <b>简体中文</b> · <a href="./README_EN.md">English</a>
 </p>
